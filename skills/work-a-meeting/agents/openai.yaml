@@ -1,0 +1,11 @@
+interface:
+  display_name: "Work a client meeting"
+  short_description: "Work a meeting in chat with your Firm Brain."
+  default_prompt: "Use $work-a-meeting to help me with Prezentd."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "prezentd"
+      description: "Prezentd firm knowledge and meeting workspace"
+      transport: "streamable_http"
+      url: "https://app.prezentd.com/mcp"

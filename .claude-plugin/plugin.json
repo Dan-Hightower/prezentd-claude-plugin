@@ -1,0 +1,13 @@
+{
+  "name": "prezentd",
+  "version": "0.2.3",
+  "description": "Prezentd helps financial advisors and firms build consistent, on-brand, client-ready presentations and deliverables. Choose templates from our library, customize them, store them for repeat use, then apply them to specific clients. Support your firm\u2019s compliance process with automatically applied disclosures and review/approval workflows.",
+  "author": {
+    "name": "Prezentd - for financial advisors",
+    "url": "https://www.prezentd.com"
+  },
+  "homepage": "https://www.prezentd.com",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "license": "Proprietary"
+}

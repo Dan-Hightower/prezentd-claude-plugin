@@ -1,0 +1,11 @@
+interface:
+  display_name: "Get started with Prezentd"
+  short_description: "Set up your firm and personalize an advisory template."
+  default_prompt: "Use $get-started to help me with Prezentd."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "prezentd"
+      description: "Prezentd firm knowledge and meeting workspace"
+      transport: "streamable_http"
+      url: "https://app.prezentd.com/mcp"
