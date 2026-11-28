@@ -9,5 +9,7 @@
   "homepage": "https://www.prezentd.com",
   "skills": "./skills/",
   "mcpServers": "./.mcp.json",
-  "license": "Proprietary"
+  "license": "Proprietary",
+  "icon": "./.claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://www.prezentd.com/privacy"
 }
